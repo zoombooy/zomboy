@@ -30,6 +30,9 @@
 - **仪表盘** — 实时统计智能体、任务和工作流数据
 - **无需登录** — 零认证开销，首次运行自动创建默认工作区
 
+<img width="2550" height="1337" alt="58c05bb4339fa8730274bea3eb96c269" src="https://github.com/user-attachments/assets/59e08f5f-ad32-480a-bdab-18e9fb1e9b83" />
+
+
 ## 快速开始
 
 ```bash
