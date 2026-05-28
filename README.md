@@ -1,4 +1,4 @@
-**English** | [中文](README.zh-CN.md)
+**中文** | [English](README.en.md)
 
 ---
 
@@ -6,9 +6,9 @@
 
 # AgentFlow
 
-**Visual Agent Orchestration Platform**
+**可视化智能体编排平台**
 
-Design, connect, and run AI agent workflows with a drag-and-drop visual editor.
+通过拖拽式可视化编辑器，设计、连接并运行 AI 智能体工作流。
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -19,65 +19,65 @@ Design, connect, and run AI agent workflows with a drag-and-drop visual editor.
 
 ---
 
-## Features
+## 功能特性
 
-- **Visual Workflow Editor** — Drag-and-drop canvas with 7 node types: Agent, Condition, Parallel, Loop, Summary, Start, End
-- **Multi-Provider Agents** — Auto-detect and configure Claude Code, OpenAI Codex, Gemini, DeepSeek, Ollama, and custom endpoints
-- **Task Management** — Kanban board with 7 statuses and 5 priority levels
-- **Squad System** — Group agents into teams with leader assignment
-- **Chat Interface** — Direct conversation with any configured agent
-- **Autopilots** — Schedule agent tasks with manual, cron, or webhook triggers
-- **Dashboard** — Real-time statistics on agents, issues, and workflows
-- **No Auth Required** — Zero login friction, default workspace auto-created on first run
+- **可视化工作流编辑器** — 拖拽式画布，支持 7 种节点类型：智能体、条件、并行、循环、汇总、开始、结束
+- **多提供商智能体** — 自动检测并配置 Claude Code、OpenAI Codex、Gemini、DeepSeek、Ollama 及自定义端点
+- **任务管理** — 看板视图，7 种状态、5 种优先级
+- **小队系统** — 将智能体分组为团队，支持队长机制
+- **对话界面** — 与任意已配置的智能体直接对话
+- **自动化任务** — 支持手动、定时（Cron）、Webhook 三种触发方式
+- **仪表盘** — 实时统计智能体、任务和工作流数据
+- **无需登录** — 零认证开销，首次运行自动创建默认工作区
 
-## Quick Start
+## 快速开始
 
 ```bash
-# Install dependencies
+# 安装依赖
 npm install
 
-# Initialize database with sample data
+# 初始化数据库（含示例数据）
 npm run seed
 
-# Start development server (API + Frontend)
+# 启动开发服务器（API + 前端）
 npm run dev
 ```
 
-Open http://localhost:5173 in your browser.
+在浏览器中打开 http://localhost:5173
 
-## Agent Providers
+## 智能体提供商
 
-| Provider | Detection | Models |
-|----------|-----------|--------|
-| Claude Code | `claude --version` + env vars | Auto-detected from `ANTHROPIC_MODEL` |
-| Codex CLI | `codex --version` + env vars | OpenAI API models |
-| Gemini | API key verification | gemini-2.5-pro, gemini-2.5-flash |
-| DeepSeek | API key verification | deepseek-chat, deepseek-coder |
-| Ollama | `localhost:11434/api/tags` | All locally installed models |
-| Custom | Endpoint verification | Any OpenAI-compatible API |
+| 提供商 | 检测方式 | 模型 |
+|--------|---------|------|
+| Claude Code | `claude --version` + 环境变量 | 从 `ANTHROPIC_MODEL` 自动获取 |
+| Codex CLI | `codex --version` + 环境变量 | OpenAI API 模型 |
+| Gemini | API Key 验证 | gemini-2.5-pro, gemini-2.5-flash |
+| DeepSeek | API Key 验证 | deepseek-chat, deepseek-coder |
+| Ollama | `localhost:11434/api/tags` | 所有本地已安装模型 |
+| 自定义 | 端点验证 | 任意兼容 OpenAI API 的服务 |
 
-Click **"Auto Detect"** on the Agents page to scan your system and add configured agents in one click.
+在智能体页面点击 **"自动检测"**，即可扫描系统环境并一键添加已配置的智能体。
 
-## Tech Stack
+## 技术栈
 
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 19, TypeScript, Tailwind CSS |
-| State | Zustand |
-| Visual Editor | @xyflow/react |
-| Backend | Express 5, TypeScript |
-| Database | SQLite (better-sqlite3) |
+| 层级 | 技术 |
+|------|------|
+| 前端 | React 19, TypeScript, Tailwind CSS |
+| 状态管理 | Zustand |
+| 可视化编辑器 | @xyflow/react |
+| 后端 | Express 5, TypeScript |
+| 数据库 | SQLite (better-sqlite3) |
 
-## Scripts
+## 命令
 
-| Command | Description |
-|---------|------------|
-| `npm run dev` | Start API + frontend dev servers |
-| `npm run dev:server` | Start API server only (port 3456) |
-| `npm run dev:client` | Start Vite dev server only |
-| `npm run build` | Production build |
-| `npm run seed` | Initialize database with sample data |
+| 命令 | 说明 |
+|------|------|
+| `npm run dev` | 同时启动 API + 前端开发服务器 |
+| `npm run dev:server` | 仅启动 API 服务器（端口 3456） |
+| `npm run dev:client` | 仅启动 Vite 开发服务器 |
+| `npm run build` | 生产环境构建 |
+| `npm run seed` | 初始化数据库（含示例数据） |
 
-## License
+## 许可证
 
 MIT
